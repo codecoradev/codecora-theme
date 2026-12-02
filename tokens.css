@@ -68,7 +68,7 @@
 	 * The composed --cc-brand-gradient auto-derives from the 3 stops.
 	 * Usage:
 	 *   background: var(--cc-brand-gradient);
-	 *   -webkit-background-clip: text; color: transparent;  /* gradient text */
+	 *   -webkit-background-clip: text; color: transparent;  (gradient text)
 	 */
 	--cc-brand-1: var(--cc-mauve);
 	--cc-brand-2: var(--cc-pink);
